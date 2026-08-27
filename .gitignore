@@ -1,0 +1,27 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+.output
+*.local
+
+# environment — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# tanstack start / vite
+.tanstack
+.vinxi
+__unconfig*
+
+# prisma generated client (regenerated on install)
+server/db/generated
+
+# tests & tooling
+test-results
+playwright-report
+coverage
+*.tsbuildinfo
+
+todos.json
